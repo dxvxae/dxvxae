@@ -34,6 +34,12 @@ A full-stack web application designed to help students manage placement applicat
 - Explore new technologies.
 - Create useful real-world applications.
 
+## GitHub Statistics
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=dxvxae&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=dxvxae&layout=compact&theme=tokyonight)
+
 ## Thanks for visiting my profile!🌻 
 <!--
 **dxvxae/dxvxae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
