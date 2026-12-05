@@ -34,7 +34,7 @@ A full-stack web application designed to help students manage placement applicat
 - Explore new technologies.
 - Create useful real-world applications.
 
-
+## Thanks for visiting my profile!🌻 
 <!--
 **dxvxae/dxvxae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
