@@ -1,4 +1,39 @@
-## Hi there 👋
+
+# Hi, I'm divya! 👋
+
+Welcome to my GitHub profile!
+
+## About Me
+
+- Interested in software development and technology.
+- Building practical projects to improve my development skills.
+- Exploring frontend development, Python, and backend technologies.
+- Continuously learning and developing new ideas.
+
+## Technologies & Tools
+
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Python, Flask
+- **Database:** SQLite
+- **Tools:** VS Code, Git, GitHub
+
+## Featured Project
+
+### Placement Tracker
+
+A full-stack web application designed to help students manage placement applications, track interview schedules, and monitor placement activities.
+
+**Technologies:** HTML, CSS, JavaScript, Python, Flask, SQLite.
+
+[View Placement Tracker Repository](https://github.com/dxvxae/placement-tracker)
+
+## Goals
+
+- Build more practical development projects.
+- Improve programming and problem-solving skills.
+- Explore new technologies.
+- Create useful real-world applications.
+
 
 <!--
 **dxvxae/dxvxae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
