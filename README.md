@@ -37,6 +37,7 @@ A full-stack web application designed to help students manage placement applicat
 ## GitHub Statistics
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=dxvxae&show_icons=true&theme=tokyonight) 
+
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=dxvxae&layout=compact&theme=tokyonight)
 
 
